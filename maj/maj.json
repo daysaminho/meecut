@@ -1,0 +1,11 @@
+{
+ "version": "3.1.1",
+ "socle": "3.1.0",
+ "fichier": "meecut-3.1.1.gz",
+ "taille": 2811892,
+ "sha256": "296a19732a74f587fbe7fa972df75a95229a27ecbb07d14ac41e7febfc65ade7",
+ "nouveautes": [
+  "Tes vidéos montrent leur date et ce qu'elles contiennent",
+  "Deux vidéos n'ont plus le même nom"
+ ]
+}
