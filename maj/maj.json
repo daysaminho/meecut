@@ -1,11 +1,14 @@
 {
- "version": "3.1.1",
+ "version": "3.2.0",
  "socle": "3.1.0",
- "fichier": "meecut-3.1.1.gz",
- "taille": 2811892,
- "sha256": "296a19732a74f587fbe7fa972df75a95229a27ecbb07d14ac41e7febfc65ade7",
+ "fichier": "meecut-3.2.0.gz",
+ "taille": 5013635,
+ "sha256": "549ba8dc6134673cec129a5e0d46baaba3977e3b95d57092430379bc376ff337",
  "nouveautes": [
-  "Tes vidéos montrent leur date et ce qu'elles contiennent",
-  "Deux vidéos n'ont plus le même nom"
+  "Couleurs, lumière et contraste pour chaque morceau, avec un bouton « Améliorer tout seul »",
+  "Enlever le fond : fond vert, ou garder seulement la personne",
+  "Recadrer, tourner, miroir, et vitesse qui change petit à petit",
+  "Stickers, emojis, 9 polices, et tout peut bouger d'un endroit à un autre",
+  "Sous-titres à enregistrer pour YouTube"
  ]
 }
