@@ -1,14 +1,14 @@
 {
- "version": "3.2.0",
+ "version": "3.3.0",
  "socle": "3.1.0",
- "fichier": "meecut-3.2.0.gz",
- "taille": 5013635,
- "sha256": "549ba8dc6134673cec129a5e0d46baaba3977e3b95d57092430379bc376ff337",
+ "fichier": "meecut-3.3.0.gz",
+ "taille": 7030082,
+ "sha256": "207a88793debf8a3caaaaf702b849e231ff40f9cdfe33bbbc890c8fc04caca2f",
  "nouveautes": [
-  "Couleurs, lumière et contraste pour chaque morceau, avec un bouton « Améliorer tout seul »",
-  "Enlever le fond : fond vert, ou garder seulement la personne",
-  "Recadrer, tourner, miroir, et vitesse qui change petit à petit",
-  "Stickers, emojis, 9 polices, et tout peut bouger d'un endroit à un autre",
-  "Sous-titres à enregistrer pour YouTube"
+  "En vertical, l'image suit ton visage ou l'action",
+  "Les idées regardent aussi l'image : actions sans bruit, passages où il ne se passe rien",
+  "Des Shorts tout seuls à partir d'une longue vidéo (dans « Idées »)",
+  "Un petit guide au départ, et des raccourcis clavier (touche ?)",
+  "Un clip déjà sur le même disque n'est plus recopié"
  ]
 }
