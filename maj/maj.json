@@ -1,11 +1,15 @@
 {
- "version": "3.6.0",
+ "type": "maj",
+ "app": "meecut",
+ "plateforme": "windows",
+ "version": "3.7.0",
  "socle": "3.1.0",
- "fichier": "meecut-3.6.0.gz",
- "taille": 7032390,
- "sha256": "c2fe5be25cd16511196f41ba2e2332ad5ae53b13e61826399e36f17b685811d5",
+ "fichier": "meecut-3.7.0.gz",
+ "taille": 7033893,
+ "sha256": "264d987de173c740918ccc07da76ad88168a8abb8f494927c279cf18a7038ff3",
  "nouveautes": [
-  "MeeCut se concentre sur le montage : le direct passe dans MeeLive",
-  "Tes directs MeeLive arrivent ici, avec tes moments gardés déjà marqués"
- ]
+  "Mises à jour protégées : tout ce qui n'est pas signé par Mee est refusé",
+  "Mes vidéos : les cases sont bien alignées"
+ ],
+ "signature": "EB2Foabz1K3+sttaFY0gjyyDclv9w9uJ1iG/75Vpfq61hCRdEFx2ztFEYButmgRiwCmca7YHVv4+CS+YjlsWBw=="
 }
