@@ -1,10 +1,11 @@
 {
- "version": "3.5.0",
+ "version": "3.6.0",
  "socle": "3.1.0",
- "fichier": "meecut-3.5.0.gz",
- "taille": 7036859,
- "sha256": "0fd34849fd0fd8c2bdbef39aeefde221fccee27e92df8944b54c8d176811bda7",
+ "fichier": "meecut-3.6.0.gz",
+ "taille": 7032390,
+ "sha256": "c2fe5be25cd16511196f41ba2e2332ad5ae53b13e61826399e36f17b685811d5",
  "nouveautes": [
-  "Tes directs MeeLive arrivent dans le montage, avec les moments gardés déjà marqués"
+  "MeeCut se concentre sur le montage : le direct passe dans MeeLive",
+  "Tes directs MeeLive arrivent ici, avec tes moments gardés déjà marqués"
  ]
 }
