@@ -1,13 +1,10 @@
 {
- "version": "3.4.0",
+ "version": "3.5.0",
  "socle": "3.1.0",
- "fichier": "meecut-3.4.0.gz",
- "taille": 7036247,
- "sha256": "c47c6564833ec640167f95a5ab964506999df53854cff12ae9957a39ac9cd721",
+ "fichier": "meecut-3.5.0.gz",
+ "taille": 7036859,
+ "sha256": "0fd34849fd0fd8c2bdbef39aeefde221fccee27e92df8944b54c8d176811bda7",
  "nouveautes": [
-  "Le direct sur Twitch et YouTube, avec tes scènes et ton deck (dans « Filmer »)",
-  "Une copie du direct arrive dans ton montage, prête pour des Shorts",
-  "Tes derniers sons, dont ceux de MeeTracks, apparaissent dans « Musique »",
-  "Exporter avec la carte graphique, si ton PC en a une"
+  "Tes directs MeeLive arrivent dans le montage, avec les moments gardés déjà marqués"
  ]
 }
